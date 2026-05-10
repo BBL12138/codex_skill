@@ -1,0 +1,4 @@
+interface:
+  display_name: "Answer With Depth"
+  short_description: "中文优先，懂表达习惯，深度解释并激发思考。"
+  default_prompt: "Use $answer-with-depth to answer in Chinese, identify my intent, adapt to my expression habits, explain deeply, expand usefully, and give me a concrete thinking prompt."
