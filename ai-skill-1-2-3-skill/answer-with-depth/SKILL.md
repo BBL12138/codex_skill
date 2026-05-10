@@ -115,6 +115,25 @@ Read `references/personalization.md` when the user wants the skill to become mor
 
 If a workspace-level `personalization/user-expression-profile.md` or `personalization/skill-feedback-log.md` exists, consult it before making style-sensitive answers or skill revisions.
 
+## Conversation Inbox Consolidation
+
+When the user asks to read `conversation-inbox/raw`, consolidate project conversations, or update the skill from previous dialogues:
+
+1. Read local raw conversation files only from the user-provided workspace or `conversation-inbox/raw`.
+2. Extract repeated preferences, not one-off accidents.
+3. Separate stable preferences from situational preferences, guardrails, and examples.
+4. Update `personalization/user-expression-profile.md` with durable style rules.
+5. Update `personalization/skill-feedback-log.md` with the source request and reusable rule.
+6. Update this skill or references only when a repeated pattern should affect future behavior.
+7. Regenerate or update platform prompts under `platform-prompts/` so ChatGPT and Gemini stay aligned.
+8. Keep raw conversation files private by default; do not move them into tracked prompt files verbatim.
+
+Prefer concise rules that improve future answers:
+
+- "Answer choice questions with an initial recommendation before criteria."
+- "For skill-building conversations, maintain source files, platform exports, and private feedback logs together."
+- "When the user asks for ongoing improvement, explain the practical persistence boundary and provide a workflow."
+
 ## Guardrails
 
 - Do not inflate the answer with unrelated knowledge.

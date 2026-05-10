@@ -1,0 +1,7 @@
+# Keep private conversation material local by default.
+raw/*
+processed-summaries/*
+
+# Keep directory placeholders.
+!raw/.gitkeep
+!processed-summaries/.gitkeep

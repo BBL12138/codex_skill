@@ -115,6 +115,12 @@ For Codex/local use:
 - Record stable preferences in `personalization/user-expression-profile.md`.
 - Record raw usage feedback in `personalization/skill-feedback-log.md`.
 - Periodically ask Codex to merge repeated feedback into the Skill and regenerate the platform prompts.
+- Put private exported project conversations in `conversation-inbox/raw/`.
+- Use this command to consolidate them:
+
+```text
+请阅读 conversation-inbox/raw 里的项目对话，把重复出现的偏好沉淀成长期规则，并更新我的 skill、个人表达档案和平台提示词。
+```
 
 For ChatGPT and Gemini web:
 
